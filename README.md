@@ -6,8 +6,6 @@ This repository contains Data Structure practical programs written in **C langua
 
 The programs cover important Data Structure concepts, including arrays, linked lists, stacks, queues, searching, sorting, matrices, and Binary Search Trees.
 
-Each program is organized with a meaningful filename and question heading to make it easy to understand, access, and practice.
-
 ## Topics Covered
 
 - **Arrays:** Traversal, Insertion, Deletion, Searching, Sorting, Merging
