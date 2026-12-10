@@ -22,7 +22,6 @@ The programs cover important Data Structure concepts, including arrays, linked l
 ## Programming Language
 
 - C Language
-- Turbo C compatible programming style
 
 ## How to Run
 
